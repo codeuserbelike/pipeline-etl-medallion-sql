@@ -1,0 +1,574 @@
+{
+  "bank_name": "Banco Andino Digital",
+  "currency": "COP",
+  "summary": {
+    "run_id": "run_24b46948c1",
+    "batches_processed": [
+      "batch_2026_12_26",
+      "batch_2026_12_27",
+      "batch_2026_12_28"
+    ],
+    "bronze_total_events": 6000,
+    "bronze_transactions": 5700,
+    "bronze_disputes": 300,
+    "silver_total_valid": 5292,
+    "silver_transactions": 5040,
+    "silver_disputes": 252,
+    "silver_quarantine": 324,
+    "deduped_total": 384,
+    "tx_deduped_total": 360,
+    "disputes_deduped_total": 24,
+    "gold_daily_channel_rows": 15,
+    "gold_customer_360_rows": 420,
+    "gold_dispute_summary_rows": 59,
+    "silver_volume_cop": 1522173096.76,
+    "gold_volume_cop": 1522173096.76,
+    "reconciliation_diff_cop": 0.0,
+    "total_duration_ms": 401.906,
+    "all_sla_ok": true
+  },
+  "quarantine_breakdown": [
+    {
+      "batch_id": "batch_2026_12_26",
+      "contract_rule": "positive_amount_cop",
+      "violation_count": 27
+    },
+    {
+      "batch_id": "batch_2026_12_27",
+      "contract_rule": "positive_amount_cop",
+      "violation_count": 27
+    },
+    {
+      "batch_id": "batch_2026_12_28",
+      "contract_rule": "positive_amount_cop",
+      "violation_count": 27
+    },
+    {
+      "batch_id": "batch_2026_12_26",
+      "contract_rule": "required_non_null.customer_id",
+      "violation_count": 21
+    },
+    {
+      "batch_id": "batch_2026_12_27",
+      "contract_rule": "required_non_null.customer_id",
+      "violation_count": 21
+    },
+    {
+      "batch_id": "batch_2026_12_28",
+      "contract_rule": "required_non_null.customer_id",
+      "violation_count": 21
+    },
+    {
+      "batch_id": "batch_2026_12_26",
+      "contract_rule": "allowed_channel",
+      "violation_count": 18
+    },
+    {
+      "batch_id": "batch_2026_12_26",
+      "contract_rule": "valid_iso8601_timestamp",
+      "violation_count": 18
+    },
+    {
+      "batch_id": "batch_2026_12_27",
+      "contract_rule": "allowed_channel",
+      "violation_count": 18
+    },
+    {
+      "batch_id": "batch_2026_12_27",
+      "contract_rule": "valid_iso8601_timestamp",
+      "violation_count": 18
+    },
+    {
+      "batch_id": "batch_2026_12_28",
+      "contract_rule": "allowed_channel",
+      "violation_count": 18
+    },
+    {
+      "batch_id": "batch_2026_12_28",
+      "contract_rule": "valid_iso8601_timestamp",
+      "violation_count": 18
+    },
+    {
+      "batch_id": "batch_2026_12_26",
+      "contract_rule": "valid_currency",
+      "violation_count": 14
+    },
+    {
+      "batch_id": "batch_2026_12_27",
+      "contract_rule": "valid_currency",
+      "violation_count": 14
+    },
+    {
+      "batch_id": "batch_2026_12_28",
+      "contract_rule": "valid_currency",
+      "violation_count": 14
+    },
+    {
+      "batch_id": "batch_2026_12_26",
+      "contract_rule": "max_amount_cop_limit",
+      "violation_count": 10
+    },
+    {
+      "batch_id": "batch_2026_12_27",
+      "contract_rule": "max_amount_cop_limit",
+      "violation_count": 10
+    },
+    {
+      "batch_id": "batch_2026_12_28",
+      "contract_rule": "max_amount_cop_limit",
+      "violation_count": 10
+    }
+  ],
+  "daily_channel_kpis": [
+    {
+      "event_date": "2026-12-26",
+      "channel": "web",
+      "total_transactions": 393,
+      "approved_transactions": 338,
+      "declined_transactions": 29,
+      "pending_transactions": 26,
+      "total_volume_cop": 201712022.65,
+      "approved_volume_cop": 171984852.01,
+      "avg_ticket_cop": 513262.14,
+      "approval_rate_pct": 86.01,
+      "dispute_count": 25,
+      "dispute_amount_cop": 11673953.52,
+      "dispute_rate_pct": 6.36
+    },
+    {
+      "event_date": "2026-12-26",
+      "channel": "app_movil",
+      "total_transactions": 704,
+      "approved_transactions": 615,
+      "declined_transactions": 63,
+      "pending_transactions": 26,
+      "total_volume_cop": 171268110.3,
+      "approved_volume_cop": 148940230.87,
+      "avg_ticket_cop": 243278.57,
+      "approval_rate_pct": 87.36,
+      "dispute_count": 31,
+      "dispute_amount_cop": 4570816.38,
+      "dispute_rate_pct": 4.4
+    },
+    {
+      "event_date": "2026-12-26",
+      "channel": "cajero",
+      "total_transactions": 191,
+      "approved_transactions": 163,
+      "declined_transactions": 19,
+      "pending_transactions": 9,
+      "total_volume_cop": 61467330.97,
+      "approved_volume_cop": 52301157.95,
+      "avg_ticket_cop": 321818.49,
+      "approval_rate_pct": 85.34,
+      "dispute_count": 10,
+      "dispute_amount_cop": 2468234.56,
+      "dispute_rate_pct": 5.24
+    },
+    {
+      "event_date": "2026-12-26",
+      "channel": "pos",
+      "total_transactions": 268,
+      "approved_transactions": 237,
+      "declined_transactions": 27,
+      "pending_transactions": 4,
+      "total_volume_cop": 50434566.49,
+      "approved_volume_cop": 45476975.72,
+      "avg_ticket_cop": 188188.68,
+      "approval_rate_pct": 88.43,
+      "dispute_count": 11,
+      "dispute_amount_cop": 1800164.98,
+      "dispute_rate_pct": 4.1
+    },
+    {
+      "event_date": "2026-12-26",
+      "channel": "corresponsal",
+      "total_transactions": 124,
+      "approved_transactions": 108,
+      "declined_transactions": 11,
+      "pending_transactions": 5,
+      "total_volume_cop": 21498530.31,
+      "approved_volume_cop": 18585389.95,
+      "avg_ticket_cop": 173375.24,
+      "approval_rate_pct": 87.1,
+      "dispute_count": 7,
+      "dispute_amount_cop": 852616.64,
+      "dispute_rate_pct": 5.65
+    },
+    {
+      "event_date": "2026-12-27",
+      "channel": "web",
+      "total_transactions": 373,
+      "approved_transactions": 322,
+      "declined_transactions": 41,
+      "pending_transactions": 10,
+      "total_volume_cop": 190516284.33,
+      "approved_volume_cop": 164478345.14,
+      "avg_ticket_cop": 510767.52,
+      "approval_rate_pct": 86.33,
+      "dispute_count": 19,
+      "dispute_amount_cop": 8171646.83,
+      "dispute_rate_pct": 5.09
+    },
+    {
+      "event_date": "2026-12-27",
+      "channel": "app_movil",
+      "total_transactions": 738,
+      "approved_transactions": 643,
+      "declined_transactions": 71,
+      "pending_transactions": 24,
+      "total_volume_cop": 179204404.87,
+      "approved_volume_cop": 155914197.58,
+      "avg_ticket_cop": 242824.4,
+      "approval_rate_pct": 87.13,
+      "dispute_count": 33,
+      "dispute_amount_cop": 5765623.34,
+      "dispute_rate_pct": 4.47
+    },
+    {
+      "event_date": "2026-12-27",
+      "channel": "cajero",
+      "total_transactions": 178,
+      "approved_transactions": 149,
+      "declined_transactions": 18,
+      "pending_transactions": 11,
+      "total_volume_cop": 64535083.01,
+      "approved_volume_cop": 52708595.62,
+      "avg_ticket_cop": 362556.65,
+      "approval_rate_pct": 83.71,
+      "dispute_count": 6,
+      "dispute_amount_cop": 1722028.58,
+      "dispute_rate_pct": 3.37
+    },
+    {
+      "event_date": "2026-12-27",
+      "channel": "pos",
+      "total_transactions": 250,
+      "approved_transactions": 216,
+      "declined_transactions": 24,
+      "pending_transactions": 10,
+      "total_volume_cop": 44929873.18,
+      "approved_volume_cop": 38991766.03,
+      "avg_ticket_cop": 179719.49,
+      "approval_rate_pct": 86.4,
+      "dispute_count": 17,
+      "dispute_amount_cop": 2179928.17,
+      "dispute_rate_pct": 6.8
+    },
+    {
+      "event_date": "2026-12-27",
+      "channel": "corresponsal",
+      "total_transactions": 141,
+      "approved_transactions": 121,
+      "declined_transactions": 15,
+      "pending_transactions": 5,
+      "total_volume_cop": 24021485.85,
+      "approved_volume_cop": 20951777.05,
+      "avg_ticket_cop": 170365.15,
+      "approval_rate_pct": 85.82,
+      "dispute_count": 9,
+      "dispute_amount_cop": 1486765.12,
+      "dispute_rate_pct": 6.38
+    },
+    {
+      "event_date": "2026-12-28",
+      "channel": "web",
+      "total_transactions": 397,
+      "approved_transactions": 347,
+      "declined_transactions": 37,
+      "pending_transactions": 13,
+      "total_volume_cop": 196622617.78,
+      "approved_volume_cop": 171813659.47,
+      "avg_ticket_cop": 495271.08,
+      "approval_rate_pct": 87.41,
+      "dispute_count": 23,
+      "dispute_amount_cop": 9513329.45,
+      "dispute_rate_pct": 5.79
+    },
+    {
+      "event_date": "2026-12-28",
+      "channel": "app_movil",
+      "total_transactions": 722,
+      "approved_transactions": 634,
+      "declined_transactions": 66,
+      "pending_transactions": 22,
+      "total_volume_cop": 181109339.97,
+      "approved_volume_cop": 161462508.8,
+      "avg_ticket_cop": 250843.96,
+      "approval_rate_pct": 87.81,
+      "dispute_count": 35,
+      "dispute_amount_cop": 6768934.4,
+      "dispute_rate_pct": 4.85
+    },
+    {
+      "event_date": "2026-12-28",
+      "channel": "cajero",
+      "total_transactions": 175,
+      "approved_transactions": 153,
+      "declined_transactions": 14,
+      "pending_transactions": 8,
+      "total_volume_cop": 60874203.84,
+      "approved_volume_cop": 50226075.14,
+      "avg_ticket_cop": 347852.59,
+      "approval_rate_pct": 87.43,
+      "dispute_count": 8,
+      "dispute_amount_cop": 2504360.72,
+      "dispute_rate_pct": 4.57
+    },
+    {
+      "event_date": "2026-12-28",
+      "channel": "pos",
+      "total_transactions": 253,
+      "approved_transactions": 224,
+      "declined_transactions": 22,
+      "pending_transactions": 7,
+      "total_volume_cop": 51362190.55,
+      "approved_volume_cop": 46397987.17,
+      "avg_ticket_cop": 203012.61,
+      "approval_rate_pct": 88.54,
+      "dispute_count": 11,
+      "dispute_amount_cop": 1565145.93,
+      "dispute_rate_pct": 4.35
+    },
+    {
+      "event_date": "2026-12-28",
+      "channel": "corresponsal",
+      "total_transactions": 133,
+      "approved_transactions": 121,
+      "declined_transactions": 10,
+      "pending_transactions": 2,
+      "total_volume_cop": 22617052.66,
+      "approved_volume_cop": 20295943.16,
+      "avg_ticket_cop": 170053.03,
+      "approval_rate_pct": 90.98,
+      "dispute_count": 7,
+      "dispute_amount_cop": 754607.16,
+      "dispute_rate_pct": 5.26
+    }
+  ],
+  "channel_totals": [
+    {
+      "channel": "web",
+      "total_transactions": 1163,
+      "approved_transactions": 1007,
+      "total_volume_cop": 588850924.76,
+      "dispute_count": 67,
+      "approval_rate_pct": 86.59,
+      "dispute_rate_pct": 5.76
+    },
+    {
+      "channel": "app_movil",
+      "total_transactions": 2164,
+      "approved_transactions": 1892,
+      "total_volume_cop": 531581855.14,
+      "dispute_count": 99,
+      "approval_rate_pct": 87.43,
+      "dispute_rate_pct": 4.57
+    },
+    {
+      "channel": "cajero",
+      "total_transactions": 544,
+      "approved_transactions": 465,
+      "total_volume_cop": 186876617.82,
+      "dispute_count": 24,
+      "approval_rate_pct": 85.48,
+      "dispute_rate_pct": 4.41
+    },
+    {
+      "channel": "pos",
+      "total_transactions": 771,
+      "approved_transactions": 677,
+      "total_volume_cop": 146726630.22,
+      "dispute_count": 39,
+      "approval_rate_pct": 87.81,
+      "dispute_rate_pct": 5.06
+    },
+    {
+      "channel": "corresponsal",
+      "total_transactions": 398,
+      "approved_transactions": 350,
+      "total_volume_cop": 68137068.82,
+      "dispute_count": 23,
+      "approval_rate_pct": 87.94,
+      "dispute_rate_pct": 5.78
+    }
+  ],
+  "customer_segments": [
+    {
+      "customer_segment": "VIP",
+      "customers": 211,
+      "total_spend_cop": 976225316.61,
+      "avg_ticket_cop": 333424.33
+    },
+    {
+      "customer_segment": "Preferente",
+      "customers": 184,
+      "total_spend_cop": 512021181.87,
+      "avg_ticket_cop": 277337.69
+    },
+    {
+      "customer_segment": "Masivo",
+      "customers": 25,
+      "total_spend_cop": 33926598.28,
+      "avg_ticket_cop": 219958.06
+    }
+  ],
+  "lineage_runs": [
+    {
+      "batch_id": "batch_2026_12_26",
+      "layer": "bronze",
+      "entity_type": "transactions",
+      "rows_in": 1900,
+      "rows_valid": 1900,
+      "rows_deduped": 0,
+      "rows_quarantined": 0,
+      "rows_out": 1900,
+      "duration_ms": 51.185,
+      "sla_ok": 1
+    },
+    {
+      "batch_id": "batch_2026_12_26",
+      "layer": "bronze",
+      "entity_type": "disputes",
+      "rows_in": 100,
+      "rows_valid": 100,
+      "rows_deduped": 0,
+      "rows_quarantined": 0,
+      "rows_out": 100,
+      "duration_ms": 3.93,
+      "sla_ok": 1
+    },
+    {
+      "batch_id": "batch_2026_12_26",
+      "layer": "silver",
+      "entity_type": "transactions",
+      "rows_in": 1900,
+      "rows_valid": 1680,
+      "rows_deduped": 120,
+      "rows_quarantined": 100,
+      "rows_out": 1680,
+      "duration_ms": 62.73,
+      "sla_ok": 1
+    },
+    {
+      "batch_id": "batch_2026_12_26",
+      "layer": "silver",
+      "entity_type": "disputes",
+      "rows_in": 100,
+      "rows_valid": 84,
+      "rows_deduped": 8,
+      "rows_quarantined": 8,
+      "rows_out": 84,
+      "duration_ms": 2.877,
+      "sla_ok": 1
+    },
+    {
+      "batch_id": "batch_2026_12_27",
+      "layer": "bronze",
+      "entity_type": "transactions",
+      "rows_in": 1900,
+      "rows_valid": 1900,
+      "rows_deduped": 0,
+      "rows_quarantined": 0,
+      "rows_out": 1900,
+      "duration_ms": 57.228,
+      "sla_ok": 1
+    },
+    {
+      "batch_id": "batch_2026_12_27",
+      "layer": "bronze",
+      "entity_type": "disputes",
+      "rows_in": 100,
+      "rows_valid": 100,
+      "rows_deduped": 0,
+      "rows_quarantined": 0,
+      "rows_out": 100,
+      "duration_ms": 3.388,
+      "sla_ok": 1
+    },
+    {
+      "batch_id": "batch_2026_12_27",
+      "layer": "silver",
+      "entity_type": "transactions",
+      "rows_in": 1900,
+      "rows_valid": 1680,
+      "rows_deduped": 120,
+      "rows_quarantined": 100,
+      "rows_out": 1680,
+      "duration_ms": 58.728,
+      "sla_ok": 1
+    },
+    {
+      "batch_id": "batch_2026_12_27",
+      "layer": "silver",
+      "entity_type": "disputes",
+      "rows_in": 100,
+      "rows_valid": 84,
+      "rows_deduped": 8,
+      "rows_quarantined": 8,
+      "rows_out": 84,
+      "duration_ms": 4.092,
+      "sla_ok": 1
+    },
+    {
+      "batch_id": "batch_2026_12_28",
+      "layer": "bronze",
+      "entity_type": "transactions",
+      "rows_in": 1900,
+      "rows_valid": 1900,
+      "rows_deduped": 0,
+      "rows_quarantined": 0,
+      "rows_out": 1900,
+      "duration_ms": 39.203,
+      "sla_ok": 1
+    },
+    {
+      "batch_id": "batch_2026_12_28",
+      "layer": "bronze",
+      "entity_type": "disputes",
+      "rows_in": 100,
+      "rows_valid": 100,
+      "rows_deduped": 0,
+      "rows_quarantined": 0,
+      "rows_out": 100,
+      "duration_ms": 2.457,
+      "sla_ok": 1
+    },
+    {
+      "batch_id": "batch_2026_12_28",
+      "layer": "silver",
+      "entity_type": "transactions",
+      "rows_in": 1900,
+      "rows_valid": 1680,
+      "rows_deduped": 120,
+      "rows_quarantined": 100,
+      "rows_out": 1680,
+      "duration_ms": 43.826,
+      "sla_ok": 1
+    },
+    {
+      "batch_id": "batch_2026_12_28",
+      "layer": "silver",
+      "entity_type": "disputes",
+      "rows_in": 100,
+      "rows_valid": 84,
+      "rows_deduped": 8,
+      "rows_quarantined": 8,
+      "rows_out": 84,
+      "duration_ms": 1.532,
+      "sla_ok": 1
+    },
+    {
+      "batch_id": "ALL_BATCHES",
+      "layer": "gold",
+      "entity_type": "analytical_marts",
+      "rows_in": 5292,
+      "rows_valid": 5292,
+      "rows_deduped": 0,
+      "rows_quarantined": 0,
+      "rows_out": 494,
+      "duration_ms": 37.001,
+      "sla_ok": 1
+    }
+  ]
+}
